@@ -1,0 +1,5 @@
+{
+  "name": "FleetFlow - Vehicle Management Dashboard",
+  "description": "A comprehensive dashboard for tracking vehicle income, expenses, mileage, and services. Includes subscription management, role-based access, and AI-powered reporting summaries.",
+  "requestFramePermissions": []
+}
